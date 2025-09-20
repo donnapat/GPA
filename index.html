@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GPA Calculator</title>
+
+    <!-- Tailwind CDN -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              pink50: '#ffe4ec',
+              pink100: '#ffcce0',
+              pink200: '#ffa3c2',
+              pink300: '#ff7aaa',
+              pink400: '#ff528c',
+              pink500: '#ff2970',
+              pink700: '#d1004b'
+            }
+          }
+        },
+        mode: 'jit',
+      }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-pink50">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
